@@ -1,0 +1,1 @@
+Please refer to [the wiki here](https://github.com/botletics/SIM7000-LTE-Shield/wiki)
